@@ -1,0 +1,19 @@
+{
+  "name": "express-deploy-app",
+  "version": "1.0.0",
+  "description": "A simple Express.js application ready for deployment.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "node",
+    "deployment"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.3"
+  }
+}
